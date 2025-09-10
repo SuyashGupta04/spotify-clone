@@ -1,12 +1,65 @@
-# React + Vite
+🎵 Spotify Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Spotify-inspired music streaming web app built using React.js.
+This project replicates the core UI and player functionality of Spotify, including navigation, playlists, and an audio player.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🎧 Music Player – Play, pause, skip, and control songs.
 
-## Expanding the ESLint configuration
+🖼️ Spotify-like UI – Sidebar navigation, display area, and bottom player bar.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🌐 Routing – Seamless page navigation using React Router.
+
+📦 Context API – Global state management for audio player (track info, playback state).
+
+🎨 Responsive Design – Styled with Tailwind CSS for a modern dark theme.
+
+🛠️ Tech Stack
+
+React.js – Frontend framework
+
+React Router DOM – Page routing
+
+Context API – Global state management
+
+Tailwind CSS – Styling
+
+HTML5 <audio> API – Music playback
+
+📂 Project Structure
+
+spotify-clone/
+│── public/               # Static files
+│── src/
+│   ├── components/       # Reusable UI components (Sidebar, Player, Display)
+│   ├── context/          # PlayerContext (global state for audio)
+│   ├── assets/           # Images, logos, icons
+│   ├── App.jsx           # Main layout
+│   ├── main.jsx          # React entry point
+│   ├── index.css         # Global styles
+│── index.html            # Entry HTML file
+│── package.json          # Dependencies & scripts
+│── README.md             # Project documentation
+
+⚙️ Installation & Setup
+
+Clone the repository
+
+git clone https://github.com/yourusername/spotify-clone.git
+cd spotify-clone
+
+
+Install dependencies
+
+npm install
+
+
+Run the project
+
+npm run dev
+
+
+Open in browser
+
+http://localhost:5173/
